@@ -12,9 +12,9 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-    - uses: actions/checkout@v3
+    - uses: actions/checkout@a37ce9120846195fa4ece8f58b268e6043cb2f26 # v3.7.0
     - name: Setup .NET
-      uses: actions/setup-dotnet@v2
+      uses: actions/setup-dotnet@8e6bd2905eef86446227f003dda1deb3916c4aaf # v2.2.1
       with:
         dotnet-version: 6.0.x
     - name: Restore dependencies
@@ -26,7 +26,7 @@ jobs:
     - name: Copy Coverage To Predictable Location
       run: cp ZenLib.Tests/TestResults/**/coverage.opencover.xml ZenLib.Tests/TestResults/coverage.opencover.xml
     - name: Create Test Coverage Badge
-      uses: simon-k/dotnet-code-coverage-badge@v1.0.0
+      uses: simon-k/dotnet-code-coverage-badge@481191ec44286e8d401ad98797299b6226df63a6 # v1.0.0
       id: create_coverage_badge
       with:
         label: Coverage
